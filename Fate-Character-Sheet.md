@@ -6,3 +6,5 @@ Fatecharactersheet.com is a website that allows you to create and manage your ch
 Being a subscriber lets you use your character sheets with Roll20. For more information about this please visit the [Fate of 20 Page](https://github.com/sheibeck/fcs/wiki/Fate-of-20)
 
 ## FAQ
+**Q**: I don't see a way to subscribe
+* **A**: Subscriptions and Roll20 integration are currently in testing. They will be releasing soon.
