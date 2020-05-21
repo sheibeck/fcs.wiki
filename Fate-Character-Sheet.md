@@ -7,4 +7,4 @@ Being a subscriber lets you use your character sheets with Roll20. For more info
 
 ## FAQ
 **Q**: I don't see a way to subscribe
-* **A**: Subscriptions and Roll20 integration are currently in testing. They will be releasing soon.
+* **A**: Subscriptions and Roll20 integration are currently in testing. They will be releasing soon. If you want to be a tester go checkout the [Fate of 20 Page](https://github.com/sheibeck/fcs/wiki/Fate-of-20) page.
