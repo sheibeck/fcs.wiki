@@ -12,16 +12,16 @@ Once you have met the criteria above, open up Roll20 and FateCharactersheet in y
 ### This feature is currently in **testing** and will be releasing soon. If you wish to become a tester contact us by commenting on this [enhancement](https://github.com/sheibeck/fcs/issues/27).
 
 # FAQ
-**Q:** I can't subscribe or see any Roll20 buttons
+**Q:** **I can't subscribe or see any Roll20 buttons**
 * **A:** Subscriptions and Roll20 support aren't enabled yet, but are coming soon. These are currently in testing and are coming soon!
 
-**Q:** When I click the icons on my character sheet, nothing happens
+**Q:** **When I click the icons on my character sheet, nothing happens**
 * **A:** Make sure that roll20 is running and that you only have one open campaign.
 
-**Q:** Roll20 isn't showing any messages.
+**Q:** **Roll20 isn't showing any messages.**
 * **A:** Try refreshing your browser tab for both Roll20 and Fatecharactersheet.com. Also, make sure you only have one active Roll20.net game running in your browser.
 
-**Q:** Roll20 isn't displaying my stunts/extras.
+**Q:** **Roll20 isn't displaying my stunts/extras.**
 * **A:** Make sure your Stunts and Extras are 1 per line and have a name and description separated by a colon
     * Quick Draw: You can spend a Fate Point to go first in any combat.
     * Sword of Ill-Omens: During combat this sword can make a mental attack on your enemies.
