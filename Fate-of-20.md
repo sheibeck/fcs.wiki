@@ -21,3 +21,8 @@ Once you have met the criteria above, open up Roll20 and FateCharactersheet in y
 **Q:** Roll20 isn't showing any messages.
 * **A:** Try refreshing your browser tab for both Roll20 and Fatecharactersheet.com. Also, make sure you only have one active Roll20.net game running in your browser.
 
+**Q:** Roll20 isn't displaying my stunts/extras.
+* **A:** Make sure your Stunts and Extras are 1 per line and have a name and description separated by a colon
+    * Quick Draw**:** You can spend a Fate Point to go first in any combat.
+    * Sword of Ill-Omens**:** During combat this sword can make a mental attack on your enemies.
+
