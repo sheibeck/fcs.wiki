@@ -7,12 +7,17 @@ Fate of 20 is a chrome extension that will let you interact with [Roll20](https:
   * Download the extension [zip file](https://github.com/sheibeck/fcs/blob/develop/fateof20-extension/fateof20-extension.zip) and unzip it.
   * Go to Chrome -> Extensions. Enable Developer Tools. Choose "Load Unpacked Extension".
 
-Once you have met the criteria above, when you open your characters you will see icons show up next to items on the character sheet. Clicking/modifying these items will send appropriate messages to your Roll20 campaign.
+Once you have met the criteria above, open up Roll20 and FateCharactersheet in your browser. When you open your characters you will see icons show up next to items on the character sheet. Clicking/modifying these items will send appropriate messages to your Roll20 campaign.
 
 ### This feature is currently in **testing** and will be releasing soon. If you wish to become a tester contact us by commenting on this [enhancement](https://github.com/sheibeck/fcs/issues/27).
 
 # FAQ
 **Q:** I can't subscribe or see any Roll20 buttons
 * **A:** Subscriptions and Roll20 support aren't enabled yet, but are coming soon. These are currently in testing and are coming soon!
+
 **Q:** When I click the icons on my character sheet, nothing happens
 * **A:** Make sure that roll20 is running and that you only have one open campaign.
+
+**Q:** Roll20 isn't showing any messages.
+* **A:** Try refreshing your browser tab for both Roll20 and Fatecharactersheet.com. Also, make sure you only have one active Roll20.net game running in your browser.
+
