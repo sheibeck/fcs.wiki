@@ -9,5 +9,7 @@ Once you have met the criteria, when you open your characters you will see icons
 ### This feature is currently in **testing** and will be releasing soon. If you wish to become a tester contact us by commenting on this [enhancement](https://github.com/sheibeck/fcs/issues/27).
 
 # FAQ
+**Q:** I can't subscribe or see any Roll20 buttons
+* **A:** Subscriptions and Roll20 support aren't enabled yet, but are coming soon. These are currently in testing and are coming soon!
 **Q:** When I click the icons on my character sheet, nothing happens
 * **A:** Make sure that roll20 is running and that you only have one open campaign.
