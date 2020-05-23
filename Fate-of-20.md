@@ -6,6 +6,7 @@ Fate of 20 is a chrome extension that will let you interact with [Roll20](https:
   * Manual loading of the extension is the only way to install it during testing because the approval process for test versions on the Chrome Store takes a very long time.
   * Download the extension [zip file](https://github.com/sheibeck/fcs/blob/develop/fateof20-extension/fateof20-extension.zip) and unzip it.
   * Go to Chrome -> Extensions. Enable Developer Tools. Choose "Load Unpacked Extension".
+  * Copy the extension Id and enter it on your Account page in Fatecharactersheet.com
 
 Once you have met the criteria above, open up Roll20 and FateCharactersheet in your browser. When you open your characters you will see icons show up next to items on the character sheet. Clicking/modifying these items will send appropriate messages to your Roll20 campaign.
 
