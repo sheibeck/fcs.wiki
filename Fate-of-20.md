@@ -1,4 +1,5 @@
 # Fate of 20
+## Installation
 Fate of 20 is a chrome extension that will let you interact with [Roll20](https://roll20.net) directly from your characters and adversaries. In order to use this feature, you must meet the following criteria:
 * **Have an account and subscription** at [Fate Character Sheet](https://fatecharactersheet.com/)
   * Currently, subscriptions are only available on [Beta](https://bit.ly/fcs-beta). On the beta site you can subscribe without paying any real money. Just use card # 4111 1111 1111 1111 and then put in any other details you want. Again, in the beta, this is only for test purposes, so you don't need your personal information here.
@@ -9,6 +10,7 @@ Fate of 20 is a chrome extension that will let you interact with [Roll20](https:
   * Go to Chrome -> Extensions. Enable Developer Tools. Choose "Load Unpacked Extension" and choose the folder you just unzipped. (If you download again for version updates, unzip to the same folder and be sure to click refresh on your extension and reload your browser)
   * Copy the extension Id and enter it on your Account page in Fatecharactersheet.com
 
+## PLAY
 Once you have met the criteria above, open up Roll20 and FateCharactersheet in your browser. When you open your characters you will see icons show up next to items on the character sheet. Clicking/modifying these items will send appropriate messages to your Roll20 campaign.
 
 ### This feature is currently in **BETA** and will be releasing soon. You can test this feature in our [beta environment](https://bit.ly/fcs-beta) which is accessible with your existing Fatecharacterssheet.com user/password. If you need any assistance please [leave a comment](https://github.com/sheibeck/fcs/issues/27) on the feature issue.
