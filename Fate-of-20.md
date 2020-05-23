@@ -20,6 +20,7 @@ Once you have met the criteria above, open up Roll20 and FateCharactersheet in y
   * Fate Accelerated
   * Fate Accelerated Custom
   * Fate Condensed
+  * Dresden Files Accelerated
 
 # FAQ
 **Q:** **I can't subscribe or see any Roll20 buttons**
