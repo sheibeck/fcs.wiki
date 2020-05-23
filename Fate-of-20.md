@@ -1,17 +1,17 @@
 # Fate of 20
 Fate of 20 is a chrome extension that will let you interact with [Roll20](https://roll20.net) directly from your characters and adversaries. In order to use this feature, you must meet the following criteria:
-* Have a subscription to [Fate Character Sheet](https://fatecharactersheet.com/register)
-* Use the Chrome web browser
-* Install the Fate of 20 chrome extension
+* **Have an account and subscription** at [Fate Character Sheet](https://fatecharactersheet.com/)
+  * Currently, subscriptions are only available on [Beta](https://bit.ly/fcs-beta). On the beta site you can subscribe without paying any real money. Just use card # 4111 1111 1111 1111 and then put in any other details you want. Again, in the beta, this is only for test purposes, so you don't need your personal information here.
+* **Use the Chrome web browser**
+* **Install the Fate of 20 chrome extension**
   * Manual loading of the extension is the only way to install it during testing because the approval process for test versions on the Chrome Store takes a very long time.
   * Download the extension [zip file](https://github.com/sheibeck/fcs/blob/develop/fateof20-extension/fateof20-extension.zip) and unzip it.
   * Go to Chrome -> Extensions. Enable Developer Tools. Choose "Load Unpacked Extension".
   * Copy the extension Id and enter it on your Account page in Fatecharactersheet.com
-  * In the beta, you can subscribe without paying any real money. Just use card # 4111 1111 1111 1111 and then put in any other details you want. Again, in the beta, this is only for test purposes, so you don't need your personal information here.
 
 Once you have met the criteria above, open up Roll20 and FateCharactersheet in your browser. When you open your characters you will see icons show up next to items on the character sheet. Clicking/modifying these items will send appropriate messages to your Roll20 campaign.
 
-### This feature is currently in **testing** and will be releasing soon. You can test this feature in our [beta environment](https://bit.ly/fcs-beta) which is accessible with your existing Fatecharacterssheet.com user/password. If you need any assistance please [leave a comment](https://github.com/sheibeck/fcs/issues/27) on the feature issue.
+### This feature is currently in **BETA** and will be releasing soon. You can test this feature in our [beta environment](https://bit.ly/fcs-beta) which is accessible with your existing Fatecharacterssheet.com user/password. If you need any assistance please [leave a comment](https://github.com/sheibeck/fcs/issues/27) on the feature issue.
 * Currently Supported Sheets in Beta
   * Fate Accelerated
   * Fate Accelerated Custom
