@@ -22,6 +22,7 @@ Once you have met the criteria above, open up Roll20 and FateCharactersheet in y
   * Fate Condensed
   * Fate Core (no skills yet)
   * Dresden Files Accelerated
+  * Fate Freeport
   * Adversaries
 
 # FAQ
