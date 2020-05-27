@@ -22,6 +22,8 @@ Once you have met the criteria above, open up Roll20 and FateCharactersheet in y
   * Fate Accelerated Custom
   * Fate Condensed
   * Fate Core
+  * Fate Core Custom
+  * Fate of Cthulhu
   * Dresden Files Accelerated
   * Fate Freeport
   * Adversaries
