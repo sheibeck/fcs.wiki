@@ -9,11 +9,6 @@ In order to use this feature, you must meet the following criteria:
   * The latest version of any of the following browsers: Chrome, Opera, Edge
 * **Install the Fate of 20 chrome extension**
   * [Chrome Store](https://chrome.google.com/webstore/detail/fate-of-20/fmejbimehejoebbhmgimpjpjdfeplpia)
-  * Manual Loading
-    * Manual loading of the extension is the only way to install it during testing because the approval process on the Chrome Store takes a **very** long time. The code we use in our extension is viewable here on Github, so you can see that we aren't doing anything malicious, just passing messages. This is a safe extension. Once development slows down we'll publish the extension in the chrome store.
-    * Download the extension [zip file](https://github.com/sheibeck/fcs/blob/develop/fateof20-extension/fateof20-extension.zip) and unzip it.
-    * Manage Extensions in your browser of choice and enable Developer Tools. Choose "Load Unpacked Extension" and choose the folder you just unzipped. (If you download again for version updates, unzip to the same folder and be sure to click refresh on your extension and reload your browser)
-    * Copy the extension Id and enter it on your Account page in Fatecharactersheet.com
 
 ## Play
 Once you have met the criteria above, open up Roll20 and FateCharactersheet in your browser. When you open your characters you will see icons show up next to items on the character sheet. Clicking/modifying these items will send appropriate messages to your Roll20 campaign.
