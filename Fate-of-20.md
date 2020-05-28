@@ -27,8 +27,8 @@ Once you have met the criteria above, open up Roll20 and FateCharactersheet in y
 **Q:** **When I click the icons on my character sheet, nothing happens**
 * **A:** Make sure that roll20 is running and that you only have one open campaign.
 
-**Q:** **Roll20 isn't showing any messages.**
-* **A:** Try refreshing your browser tab for both Roll20 and Fatecharactersheet.com. Also, make sure you only have one active Roll20.net game running in your browser.
+**Q:** **Roll20 isn't showing any messages or I don't see any icons for roll20.**
+* **A:** Make sure you have the latest version of the extension installed and you have an active subscription on fatecharactersheet.com. Launch (or refresh) your Roll20 game, then refresh your character sheet. Also, make sure you only have one active Roll20.net game running in your browser.
 
 **Q:** **Roll20 isn't displaying my stunts/extras.**
 * **A:** Make sure your Stunts and Extras are 1 per line and have a name and description separated by a colon
