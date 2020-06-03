@@ -23,7 +23,7 @@ Once you have met the criteria above, open up Roll20 and FateCharactersheet in y
 
 # FAQ
 **Q:** **I can't subscribe or see any Roll20 buttons**
-* **A:** Subscriptions and Roll20 support aren't enabled yet, but are coming soon. These are currently in testing and are coming soon!
+* **A:** Subscriptions and Roll20 support aren't enabled yet, but are coming soon. These are currently in beta and are coming soon!
 
 **Q:** **When I click the icons on my character sheet, nothing happens**
 * **A:** Make sure that roll20 is running and that you only have one open campaign.
