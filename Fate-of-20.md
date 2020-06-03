@@ -8,8 +8,8 @@ In order to use this feature, you must meet the following criteria:
 * **Have an account and subscription** at [Fate Character Sheet](https://fatecharactersheet.com/)
   * Currently, subscriptions are only available on [Beta](https://bit.ly/fcs-beta). On the beta site you can subscribe without paying any real money. Just use card # 4111 1111 1111 1111 and then put in any other details you want. Again, in the beta, this is only for test purposes, so you don't need your personal information here.
 * **Use a web browser that can load chrome extensions**
-  * The latest version of any of the following browsers: Chrome, Opera, Edge
-  * [List of Chromium Browsers](https://www.google.com/search?q=list+of+chromium+browsers&oq=list+of+chromium+browsers)
+  * The latest version of any of the following browsers
+  * Verified in: Chrome, Opera, Edge, Brave
 * **Install the Fate of 20 chrome extension**
   * [Chrome Store](https://chrome.google.com/webstore/detail/fate-of-20/fmejbimehejoebbhmgimpjpjdfeplpia)
   * Manual Loading
