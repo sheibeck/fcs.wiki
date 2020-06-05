@@ -6,7 +6,7 @@ View a list of [releases](https://github.com/sheibeck/fcs/releases)
 ## Registration
 You can register an account for free. This gives you unlimited characters, campaigns, and the ability to add adversaries.
 
-### Subscriptions
+### Subscriptions (currently in beta)
 Subscribing gives you access to the following enhanced features.
 
 * Roll20 integration
