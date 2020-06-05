@@ -23,14 +23,14 @@ The sessions can use markdown to format the text you type. This website uses Sho
 
 Additionally, there are custom tags specific to Fate Character Sheet. These tags will automatically populate the Important Things section when you use them. This allows you to see important things about your campaign at a glance. Currently, supported tags are (include the quotes when adding tags):
 
-* #"Character Name"
-* ~"Campaign Aspect"
-* !"Issue Description"
-* @"Face or Place Name"
+* **#**"_Character Name_"
+* **~**"_Campaign Aspect_"
+* **!**"_Issue Description_"
+* **@**"_Face or Place Name_"
 
 You can associate extra details to any tag by enclosing the text in square brackets and making sure it comes right after the tagged item (be sure to include the space between the tag and the brackets). For example:
 
-> !"An impending issue" [this issue becomes active if the characters mess up]
+> **!**"_An impending issue_" **[**_this issue becomes active if the characters mess up_**]**
 
 ### Notes
 * Copy a tag to your clipboard by clicking on the tagged item
