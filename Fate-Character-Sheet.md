@@ -34,7 +34,7 @@ Additionally, you can associate extra details to any tag by enclosing the text i
 
 ### Important Things
 * Copy a tag to your clipboard by clicking on the tagged item
-* Filter your sessions logs by clicking on the Filter icon (![](https://cdn3.vectorstock.com/i/1000x1000/96/22/filter-icon-vector-21679622.jpg))
+* Filter your sessions logs by clicking on the Filter icon
 * The badge with the number (x3) is how many times this tag has been used in your session logs (this does not include tags used inside extra info)
 * Highlighted items (that look like this) are a list of all the extra details that have been added to this tag. These items will not show up in the public campaign summary
 
