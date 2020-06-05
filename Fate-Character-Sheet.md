@@ -28,7 +28,7 @@ Additionally, there are custom tags specific to Fate Character Sheet. These tags
 * !"Issue Description"
 * @"Face or Place Name"
 
-Additionally, you can associate extra details to any tag by enclosing the text in square brackets and making sure it comes right after the tagged item (be sure to include the space between the tag and the brackets). For example:
+You can associate extra details to any tag by enclosing the text in square brackets and making sure it comes right after the tagged item (be sure to include the space between the tag and the brackets). For example:
 
 > !"An impending issue" [this issue becomes active if the characters mess up]
 
