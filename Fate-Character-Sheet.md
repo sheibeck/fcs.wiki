@@ -32,7 +32,7 @@ Additionally, you can associate extra details to any tag by enclosing the text i
 
 > !"An impending issue" [this issue becomes active if the characters mess up]
 
-### Important Things
+### Notes
 * Copy a tag to your clipboard by clicking on the tagged item
 * Filter your sessions logs by clicking on the Filter icon
 * The badge with the number (x3) is how many times this tag has been used in your session logs (this does not include tags used inside extra info)
