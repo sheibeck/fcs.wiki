@@ -21,7 +21,7 @@ Marking a session as public will make the session show up on the Public Campaign
 ### Session Editing
 The sessions can use markdown to format the text you type. This website uses ShodownJs for rendering markdown. The full list of supported markdown can be found at ShowdownJs.
 
-Additionally, there are custom tags specific to Fate Character Sheet. These tags will automatically populate the Important Things section when you use them. This allows you to see important things about your campaign at a glance. Currently, supported tags are:
+Additionally, there are custom tags specific to Fate Character Sheet. These tags will automatically populate the Important Things section when you use them. This allows you to see important things about your campaign at a glance. Currently, supported tags are (include the quotes when adding tags):
 
 * #"Character Name"
 * ~"Campaign Aspect"
