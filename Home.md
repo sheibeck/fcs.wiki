@@ -1,1 +1,3 @@
-Visit [Fate Character Sheet](https://github.com/sheibeck/fcs/wiki/Fate-Character-Sheet) for information about this project.
+![Fate Character Sheet Logo](https://fatecharactersheet.com/static/img/big-logo.png)
+
+>Visit our [main page](https://github.com/sheibeck/fcs/wiki/Fate-Character-Sheet) for information about this project.
