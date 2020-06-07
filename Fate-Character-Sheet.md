@@ -6,7 +6,7 @@ Fatecharactersheet.com is a website that allows you to create and manage your ch
 ## Registration
 You can register an account for free. This gives you unlimited characters, campaigns, and the ability to add adversaries.
 
-### Subscriptions (currently in beta)
+### Subscriptions
 Subscribing gives you access to the following enhanced features.
 
 * **Roll20 integration**: Character sheets and Adversaries are integrated with Roll20. For more information about this please visit the [Fate of 20 Page](https://github.com/sheibeck/fcs/wiki/Fate-of-20)
