@@ -1,6 +1,8 @@
 # Fate of 20
 Fate of 20 is a chrome extension that will let you interact with [Roll20](https://roll20.net) directly from your characters and adversaries. 
 
+> Note: We are not affiliated with Roll20 in any manner.
+
 [Demo](https://youtu.be/ziZYBMmxwlE)
 
 ## Installation
