@@ -10,6 +10,7 @@ You can register an account for free. This gives you unlimited characters, campa
 Subscribing gives you access to the following enhanced features.
 
 * **Roll20 integration**: Character sheets and Adversaries are integrated with Roll20. For more information about this please visit the [Fate of 20 Page](https://github.com/sheibeck/fcs/wiki/Fate-of-20)
+* Note: We are not affiliated with Roll20 in any manner. If you have issues please contact us.
 
 ## Campaigns
 Campaigns allow you to create session logs to track and detail your campaign world and adventures.
