@@ -14,7 +14,7 @@ To begin using the Roll20 Integration for FateCharacterSheet.com do the followin
 * **Launch your Roll20 Game**
 
 ## Play
-Once you have met the criteria above, open up Roll20 and FateCharactersheet in your browser. When you open your characters (or an Adversary) you will see blue icons show up. Clicking these icons will send appropriate messages to your Roll20 campaign. Some areas on your sheets (like Consequences, Stress and Fate Points) will have an icon in the header to denote that items in those areas will send messages to Roll20 when you use then. For example, checking a stress box will send a message to Roll20.
+Once you've done the steps above, when you open your characters (or an Adversary) you will see blue icons show up on your sheets (the icons only show up if roll20 is running.) Clicking these icons will send appropriate messages to your Roll20 chat. Some areas on your sheets (like Consequences, Stress and Fate Points) will have an icon in the header to denote that items in those areas will send messages to Roll20 when you use then. For example, checking a stress box will send a chat message to Roll20.
 
 # FAQ
 **Q:** **Roll20 isn't showing any messages or I don't see any icons for roll20.**
