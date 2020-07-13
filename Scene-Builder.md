@@ -18,10 +18,19 @@ Scene builder supports the following features:
 | ------------- | ------------- |
 | ![Scene Toolbar](https://drive.google.com/uc?export=view&id=1eYsg2xI_YWTwnt-_VmJm-5B6PW5u4g-8) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Zone**: Add a new zone to the scene <br> 3. **Add Scene Aspect**: Add a new aspect to the Scene <br> 4. **Show/Hide Chat**: Show or hide the chat log <br> 5. **Settings**: View the Scene settings <br> 6. **Share Scen Url**: Copy the scene url to the clipboard <br> 7. **Clear Chat Log**: Clear the chat log |
 
+#### Pan & Zoom
+Using your mouse you can grab any part of the scene grid and drag it around to pan around the scene. Any object on the grid will stop you from panning, so you need to hover over a visible portion of the grid. You can also zoom in and out of the scene by using your mouse wheel.
+
 ### Zone
 | Toolbar  | Description |
 | ------------- | ------------- |
 ![Zone Toolbar](https://drive.google.com/uc?export=view&id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url |
+
+#### Adding & Deleting
+Adding a zone creates an empty zone in the scene. Removing a zone will delete any objects that are in that zone.
+
+#### Moving & Resizing
+You can move a zone by grabbing the drag handle, located in the upper left corner, and dragging the zone to where you'd like. Clicking the drag handle will also engage resize mode. You'll see small, square indicators around the zone that you can grab and drag to resize the zone.
 
 ### Zone Objects
 A zone object is anything that exists in a zone. This can be a character, adversary, or NPC.
@@ -30,8 +39,23 @@ A zone object is anything that exists in a zone. This can be a character, advers
 | ------------- | ------------- |
 ![Zone Object Toolbar](https://drive.google.com/uc?export=view&id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this thing has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Make a Copy**: Make a new copy of this thing <br> 5. **Edit Portrait**: Set a portrait for this thing via a Url |
 
-### Editing/Removing objects
+#### Editing/Removing objects
 When adding Characters and Adversaries, you choose from things that have already been created on FateCharacterSheet.com and they are imported to the table. Modifying items on the table (or removing them from the table) does not affect the original object. Removing any object from the table will cause you to lose any modifications that you've made to the object since adding it to the table. ** Delete with caution **.
+
+### Playing Online
+The owner of a scene can begin an online game by clicking the "Start Game" button. The chat log will prompt you when the game is launched and let you know that it is "waiting for players...". Once the server has initialized, click the "Join Game" button and you will be logged in. The browser will prompt you to allow our website to use your Camera and Microphone.
+
+Once you've connected, share the URL to this scene with your players. A player can navigate to the scene in their browser and then click the "Join Game" button.
+
+#### Settings
+The settings panel will allow you to update your user name. You can also tell disable Audio/Video connections so that you can use the Scene Builder online, but use an alternative source for voice or video chat (this setting is coming soon!)
+
+#### Connection Troubleshooting
+* Our connections use WebRTC via your browser to make Peer to Peer connections. If your browser does not support WebRTC then you will not be able to use the online gaming functionality.
+* If a player has trouble connecting, make sure the game server is still running, then the player should refresh their browser and try using the "Join Game" button again.
+* If the game server disconnects, everyone should refresh their browser and join the game again starting with the game host (the person who owns the scene). Once the host has started the game server and logged in, then everyone should refresh and join the game. 
+  * Each time the game launches it gains a new random Id and the players need to refresh to get the new id from the scene, so it's important that they refresh AFTER the game server has started up.
+* If the host disconnects, but the game server still appears to be running, try just hitting the "Join Game" button again. If that doesn't work, you'll need to perform the steps above with restarting the game server and having everyone join the game again.
 
 
 
