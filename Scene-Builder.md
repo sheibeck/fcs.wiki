@@ -23,7 +23,12 @@ Scene builder supports the following features:
 ![Zone Toolbar](https://drive.google.com/uc?export=view&id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. Add Zone Aspect: Add an aspect to the zone <br> 2. Add Character: Add an existing Character <br> 3. Add Adversary: Add an existing Adversary <br> 4. Add NPC: Create an ad-hoc character <br> 5. Edit Zone Image: Add an image to the zone via a Url |
 
 ### Zone Objects
-![Zone Object Toolbar](https://drive.google.com/uc?export=view&id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y)
 A zone object is anything that exists in a zone. This can be a character, adversary, or npc.
+
+| Toolbar  | Description |
+| ------------- | ------------- |
+![Zone Object Toolbar](https://drive.google.com/uc?export=view&id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. Initiative Tracker: Track whether this thing has taken an action yet <br> 2. Create Advantage/Boost: Create a temporary aspect or boost on this thing <br> 3. Move To Zone: Move this thing to another zone <br> 4. Make a copy: Make a new copy of this thing <br> 5. Edit Portrait: Set a portrait for this thing via a Url | 
+
+
 
 
