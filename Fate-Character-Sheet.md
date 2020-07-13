@@ -10,7 +10,8 @@ You can register an account for free. This gives you unlimited characters, campa
 Subscribing gives you access to the following enhanced features.
 
 * **Roll20 integration**: Character sheets and Adversaries are integrated with Roll20. For more information about this please visit the [Fate of 20 Page](https://github.com/sheibeck/fcs/wiki/Fate-of-20)
-* Note: We are not affiliated with Roll20 in any manner.
+** Note: We are not affiliated with Roll20 in any manner.
+* **Scene Builder**: Scene builder is our own custom Virtual Table Top build expressly for use with Fate roleplaying games. It's easy to use and allows you to leverage all of your existing Characters and Adversaries. For additional information visit the [Scene Builder Page](https://github.com/sheibeck/fcs/wiki/Scene-Builder)
 
 ## Campaigns
 Campaigns allow you to create session logs to track and detail your campaign world and adventures.
