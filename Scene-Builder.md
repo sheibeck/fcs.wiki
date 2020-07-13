@@ -13,10 +13,14 @@ Scene builder supports the following features:
 
 ## Instructions
 ### Scene
-![Scene Toolbar](https://drive.google.com/uc?export=view&id=1eYsg2xI_YWTwnt-_VmJm-5B6PW5u4g-8)
+| Toolbar  | Description |
+| ------------- | ------------- |
+| ![Scene Toolbar](https://drive.google.com/uc?export=view&id=1eYsg2xI_YWTwnt-_VmJm-5B6PW5u4g-8) | 1. New Turn: Reset all initiative trackers <br> 2. Add Zone: Add a new zone to the scene <br> 3. Add Scene Aspect: Add a new aspect to the Scene <br> 4. Show/Hide Chat: Show or hide the chat log <br> 5. Settings: View the Scene settings <br> 6. Share Scen Url: Copy the scene url to the clipboard 7. Clear Chat Log: Clear the chat log |
 
 ### Zone
-![Zone Toolbar](https://drive.google.com/uc?export=view&id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)
+| Toolbar  | Description |
+| ------------- | ------------- |
+![Zone Toolbar](https://drive.google.com/uc?export=view&id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. Add Zone Aspect: Add an aspect to the zone <br> 2. Add Character: Add an existing Character <br> 3. Add Adversary: Add an existing Adversary <br> 4. Add NPC: Create an ad-hoc character <br> 5. Edit Zone Image: Add an image to the zone via a Url |
 
 ### Zone Objects
 ![Zone Object Toolbar](https://drive.google.com/uc?export=view&id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y)
