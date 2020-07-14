@@ -49,7 +49,7 @@ The owner of a scene can begin an online game by clicking the "Start Game" butto
 Once you've connected, share the URL to this scene with your players. A player can navigate to the scene in their browser and then click the "Join Game" button.
 
 #### Settings
-The settings panel will allow you to update your user name. You can also tell disable Audio/Video connections so that you can use the Scene Builder online, but use an alternative source for voice or video chat (this setting is coming soon!)
+The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
 
 #### Connection Troubleshooting
 * Our connections use WebRTC via your browser to make Peer to Peer connections. If your browser does not support WebRTC then you will not be able to use the online gaming functionality.
