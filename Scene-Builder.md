@@ -51,6 +51,8 @@ Once you've connected, share the URL to this scene with your players. A player c
 #### Settings
 The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
 
+![Scene Settings](https://drive.google.com/file/d/1VLoB0fxEWdCr1hrxl_DCrzXV1jkRHIJj/view?usp=sharing)
+
 #### Connection Troubleshooting
 * Our connections use WebRTC via your browser to make Peer to Peer connections. If your browser does not support WebRTC then you will not be able to use the online gaming functionality.
 * If a player has trouble connecting, make sure the game server is still running, then the player should refresh their browser and try using the "Join Game" button again.
