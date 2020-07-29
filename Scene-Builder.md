@@ -25,7 +25,7 @@ Using your mouse you can grab any part of the scene grid and drag it around to p
 ### Zone
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Toolbar](https://drive.google.com/uc?id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url |
+![Zone Toolbar](https://drive.google.com/uc?id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url <br> 6. **Move Zone Forward**: Move this zone in front of another zone <br> 7. **Move Zone Backward**: Move this zone behind another zone <br> 8. **Delete Zone**: Remove this zone and all objects in it |
 
 #### Adding & Deleting
 Adding a zone creates an empty zone in the scene. Removing a zone will delete any objects that are in that zone.
@@ -38,7 +38,7 @@ A zone object is anything that exists in a zone. This can be a character, advers
 
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Object Toolbar](https://drive.google.com/uc?id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this thing has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Make a Copy**: Make a new copy of this thing <br> 5. **Edit Portrait**: Set a portrait for this thing via a Url |
+![Zone Object Toolbar](https://drive.google.com/uc?id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this object has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Make a Copy**: Make a new copy of this thing <br> 5. **Edit Portrait**: Set a portrait for this thing via a Url <br> 6. **Delete Object**: Delete this object |
 
 #### Editing/Removing objects
 When adding Characters and Adversaries, you choose from things that have already been created on FateCharacterSheet.com and they are imported to the table. Modifying items on the table (or removing them from the table) does not affect the original object. Removing any object from the table will cause you to lose any modifications that you've made to the object since adding it to the table. *Delete with caution!*.
