@@ -17,7 +17,7 @@ Scene builder supports the following features:
 ### Scene
 | Toolbar  | Description |
 | ------------- | ------------- |
-| ![Scene Toolbar](https://drive.google.com/uc?export=view&id=1eYsg2xI_YWTwnt-_VmJm-5B6PW5u4g-8) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Zone**: Add a new zone to the scene <br> 3. **Add Scene Aspect**: Add a new aspect to the Scene <br> 4. **Show/Hide Chat**: Show or hide the chat log <br> 5. **Settings**: View the Scene settings <br> 6. **Share Scen Url**: Copy the scene url to the clipboard <br> 7. **Clear Chat Log**: Clear the chat log |
+| ![Scene Toolbar](https://drive.google.com/uc?id=1eYsg2xI_YWTwnt-_VmJm-5B6PW5u4g-8) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Zone**: Add a new zone to the scene <br> 3. **Add Scene Aspect**: Add a new aspect to the Scene <br> 4. **Show/Hide Chat**: Show or hide the chat log <br> 5. **Settings**: View the Scene settings <br> 6. **Share Scen Url**: Copy the scene url to the clipboard <br> 7. **Clear Chat Log**: Clear the chat log |
 
 #### Pan & Zoom
 Using your mouse you can grab any part of the scene grid and drag it around to pan around the scene. Any object on the grid will stop you from panning, so you need to hover over a visible portion of the grid. You can also zoom in and out of the scene by using your mouse wheel.
@@ -25,7 +25,7 @@ Using your mouse you can grab any part of the scene grid and drag it around to p
 ### Zone
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Toolbar](https://drive.google.com/uc?export=view&id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url |
+![Zone Toolbar](https://drive.google.com/uc?id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url |
 
 #### Adding & Deleting
 Adding a zone creates an empty zone in the scene. Removing a zone will delete any objects that are in that zone.
@@ -38,7 +38,7 @@ A zone object is anything that exists in a zone. This can be a character, advers
 
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Object Toolbar](https://drive.google.com/uc?export=view&id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this thing has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Make a Copy**: Make a new copy of this thing <br> 5. **Edit Portrait**: Set a portrait for this thing via a Url |
+![Zone Object Toolbar](https://drive.google.com/uc?id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this thing has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Make a Copy**: Make a new copy of this thing <br> 5. **Edit Portrait**: Set a portrait for this thing via a Url |
 
 #### Editing/Removing objects
 When adding Characters and Adversaries, you choose from things that have already been created on FateCharacterSheet.com and they are imported to the table. Modifying items on the table (or removing them from the table) does not affect the original object. Removing any object from the table will cause you to lose any modifications that you've made to the object since adding it to the table. *Delete with caution!*.
@@ -51,7 +51,7 @@ Once you've connected, share the URL to this scene with your players. A player c
 #### Settings
 The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
 
-![Scene Settings](https://drive.google.com/uc?export=view&id=1VLoB0fxEWdCr1hrxl_DCrzXV1jkRHIJj)
+![Scene Settings](https://drive.google.com/uc?id=1VLoB0fxEWdCr1hrxl_DCrzXV1jkRHIJj)
 
 #### Connection Troubleshooting
 * Our connections use WebRTC via your browser to make Peer to Peer connections. If your browser does not support WebRTC then you will not be able to use the online gaming functionality.
