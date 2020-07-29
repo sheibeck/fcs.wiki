@@ -41,8 +41,8 @@ You can associate extra details to any tag by enclosing the text in square brack
 ### Notes
 * Copy a tag to your clipboard by clicking on the tagged item
 * Filter your sessions logs by clicking on the Filter icon
-* The badge with the number (x3) is how many times this tag has been used in your session logs (this does not include tags used inside extra info)
-* Highlighted items (that look like this) are a list of all the extra details that have been added to this tag. These items will not show up in the public campaign summary
+* The number inside the badge next to each tag denotes how many times this tag has been used in your session logs (this does not include tags used inside extra info)
+* Highlighted items are a list of all the extra details that have been added to this tag. These items will not show up in the public campaign summary
 
 ## FAQ
 **Q**: **I can't save a character. I only have the option to print.**
