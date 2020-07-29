@@ -15,6 +15,9 @@ Subscribing gives you access to the following enhanced features.
   * Note: We are not affiliated with Roll20 in any manner.
 * **Scene Builder**: Scene builder is our own custom Virtual Table Top build expressly for use with Fate roleplaying games. It's easy to use and allows you to leverage all of your existing Characters and Adversaries. For additional information visit the [Scene Builder Page](https://github.com/sheibeck/fcs/wiki/Scene-Builder)
 
+#### How do I cancel my subscription?
+Navigate to your [Account Page](https://fatecharactersheet.com/account) and click the **Manage** link next to Subscription.
+
 ## Campaigns
 Campaigns allow you to create session logs to track and detail your campaign world and adventures.
 
