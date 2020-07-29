@@ -44,5 +44,4 @@ You can associate extra details to any tag by enclosing the text in square brack
 ## FAQ
 **Q**: **I can't save a character. I only have the option to print.**
   * **A**: Make sure that you have a registered account and you are logged in.
-
-**Q**: **When I'm editing my Stunts/Extras I see everything, but when I click the checkmark box to save it, I don't see everything I entered.**
+  
