@@ -14,5 +14,7 @@ We use a variety of tools to run our website. Our technology stack includes the 
   * Google Tag Manager
 * http://prerender.io/
   * To cache our pages for SEO purposes
+* Iubenda
+  * Privacy policy hosting
 
 
