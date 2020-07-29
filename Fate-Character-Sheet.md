@@ -1,7 +1,8 @@
 Fatecharactersheet.com is a website that allows you to create and manage your characters for various flavors of the Fate roleplaying system by Evil Hat. You can see the full list of supported character sheets by visiting the [character sheet list](https://fatecharactersheet.com/charactersheet). If you are interested in the technology we use you can view our [technology stack](https://github.com/sheibeck/fcs/wiki/Technology-Stack).
 
-## Release Notes
+## Release Notes & Issues
 [Latest Release](https://github.com/sheibeck/fcs/releases/latest)
+[Known Issues](https://github.com/sheibeck/fcs/issues)
 
 ## Registration
 You can register an account for free. This gives you unlimited characters, campaigns, and the ability to add adversaries.
