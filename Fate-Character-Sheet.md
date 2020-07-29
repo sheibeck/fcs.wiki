@@ -25,7 +25,7 @@ Campaigns allow you to create session logs to track and detail your campaign wor
 Marking a session as public will make the session show up on the Public Campaign Summary page. Any extra details (see below) will not show up in the campaign summary which will allow you to add these details but keep them for the GM's eyes only.
 
 ### Session Editing
-The sessions can use markdown to format the text you type. This website uses ShodownJs for rendering markdown. The full list of supported markdown can be found at ShowdownJs.
+The sessions can use markdown to format the text you type. This website uses ShodownJs for rendering markdown. The full list of supported markdown can be found at [ShowdownJs Github Page](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax).
 
 Additionally, there are custom tags specific to Fate Character Sheet. These tags will automatically populate the Important Things section when you use them. This allows you to see important things about your campaign at a glance. Currently, supported tags are (include the quotes when adding tags):
 
