@@ -2,6 +2,7 @@ Fatecharactersheet.com is a website that allows you to create and manage your ch
 
 ## Release Notes & Issues
 [Latest Release](https://github.com/sheibeck/fcs/releases/latest)
+
 [Known Issues](https://github.com/sheibeck/fcs/issues)
 
 ## Registration
