@@ -20,7 +20,7 @@ Once you've done the steps above, when you open your characters (or an Adversary
 * **A:** Make sure you have the latest version of the extension installed and you have an active subscription on fatecharactersheet.com. Next, make sure that your Roll20 table is running (try refreshing it if it's already running). Finally, refresh your character sheet.
 
 **Q:** **When I click the icons on my character sheet, nothing happens**
-* **A:** Make sure that roll20 is running and that you only have one open campaign.
+* **A:** Make sure that roll20 is running and that you only have one open instance of it.
 
 **Q:** **Roll20 isn't displaying my stunts/extras.**
 * **A:** Make sure your Stunts and Extras are 1 per line and have a name and description separated by a colon
