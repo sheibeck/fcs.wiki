@@ -30,7 +30,7 @@ Once you've done the steps above, when you open your characters (or an Adversary
 **Q:** **Why doesn't this work in Firefox? Can't Firefox run chrome extensions?**
 * **A:** Firefox does not currently support externally_connectable properties in add-ons.
 
-**Q:** **Is there a way to manually install the add-on?"**
+**Q:** **Is there a way to manually install the extension?"**
 * **A:** Download the extension [zip file](https://github.com/sheibeck/fcs/blob/develop/fateof20-extension/fateof20-extension.zip) and unzip it.
     * Manage Extensions in your browser of choice and enable Developer Tools. Choose "Load Unpacked Extension" and choose the folder you just unzipped. (If you download again for version updates, unzip to the same folder and be sure to click refresh on your extension and reload your browser)	
     * On your FateCharacterSheet Account page, scroll to the bottom and click the link for Manual Installation. Enter the Extension Id and save it.
