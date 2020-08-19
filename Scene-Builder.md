@@ -39,6 +39,8 @@ A zone object is anything that exists in a zone. This can be a character, advers
 | Toolbar  | Description |
 | ------------- | ------------- |
 ![Zone Object Toolbar](https://drive.google.com/uc?id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this object has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Make a Copy**: Make a new copy of this thing <br> 5. **Edit Portrait**: Set a portrait for this thing via a Url <br> 6. **Delete Object**: Delete this object |
+![Zone Object Toolbar](https://drive.google.com/uc?id=1T0PyK0yWI4AIzW60HkJZsS6UQvhjgPci) | 1. **Initiative Tracker**: Track whether this object has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing |
+
 
 #### Editing/Removing objects
 When adding Characters and Adversaries, you choose from things that have already been created on FateCharacterSheet.com and they are imported to the table. Modifying items on the table (or removing them from the table) does not affect the original object. Removing any object from the table will cause you to lose any modifications that you've made to the object since adding it to the table. *Delete with caution!*.
