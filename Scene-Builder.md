@@ -64,6 +64,14 @@ The settings panel will allow you to update your user name. You can also enable/
 * If the host disconnects, but the game server still appears to be running, try just hitting the "Join Game" button again. If that doesn't work, you'll need to perform the steps above with restarting the game server and having everyone join the game again.
 
 
+## FAQ
+Q. When I'm playing a character from the VTT, I can't save it. 
+A. Make sure that you are the owner of the character. You cannot edit characters that you did not create on your own account.
+
+Q. The buttons don't show up for rolling my skills to the VTT
+A. Make sure you launch the character sheet from the VTT itself by clicking on the popout icon located in the lower section of the left bar on your character.
+
+
 
 
 
