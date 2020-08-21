@@ -69,6 +69,8 @@ The settings panel will allow you to update your user name. You can also enable/
   * **A**. Make sure that you are the owner of the character. You cannot edit characters that you did not create on your own account.
 * **Q**. The buttons don't show up for rolling my skills to the VTT
   * **A**. Make sure you launch the character sheet from the VTT itself by clicking on the Play Character button located in the lower section of the left bar on your character.
+* **Q**. Do my players need a subscription to use the VTT?
+  * **A**. No, your players do not need a subscription to play in your scenes. You do need a subscription to create and run a scene.
 
 
 
