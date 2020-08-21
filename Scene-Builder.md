@@ -65,11 +65,10 @@ The settings panel will allow you to update your user name. You can also enable/
 
 
 ## FAQ
-Q. When I'm playing a character from the VTT, I can't save it. 
-A. Make sure that you are the owner of the character. You cannot edit characters that you did not create on your own account.
-
-Q. The buttons don't show up for rolling my skills to the VTT
-A. Make sure you launch the character sheet from the VTT itself by clicking on the popout icon located in the lower section of the left bar on your character.
+* **Q**. When I'm playing a character from the VTT, I can't save it. 
+  * **A**. Make sure that you are the owner of the character. You cannot edit characters that you did not create on your own account.
+* **Q**. The buttons don't show up for rolling my skills to the VTT
+  * **A**. Make sure you launch the character sheet from the VTT itself by clicking on the Play Character button located in the lower section of the left bar on your character.
 
 
 
