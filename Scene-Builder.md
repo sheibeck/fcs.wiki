@@ -1,6 +1,6 @@
 **Currently in BETA**
 
-Scene builder is a Virtual Table Top made specifically for playing Fate roleplaying games. You can use the characters and adversaries that you already created right here on FateSheetSheet.com.
+Scene builder is a Virtual Table Top made specifically for playing Fate roleplaying games. You can use the characters and adversaries that you already created right here on FateSheetSheet.com. View the [Scene Builder Demo](https://youtu.be/Uu-kFFXBwJc).
 
 ## Requirements
 This feature requires a modern internet browser (Chromium browsers [Chrome, Edge, etc] and Firefox) and requires a subscription. Other players who join your scene online **do not need a subscription** to play.
