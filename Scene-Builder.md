@@ -13,6 +13,16 @@ Scene builder supports the following features:
 * Communicate with other players via chat, audio, and video.
   * Audio/Video communications require a computer with a camera and microphone.
 
+### Playing Online
+The owner of a scene can begin an online game by clicking the "Start Game" button. The chat log will prompt you when the game is launched and let you know that it is "waiting for players...". Once the server has initialized, click the "Join Game" button and you will be logged in. The browser will prompt you to allow our website to use your Camera and Microphone.
+
+Once you've connected, share the URL to this scene with your players. A player can navigate to the scene in their browser and then click the "Join Game" button.
+
+#### Settings
+The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
+
+![Scene Settings](https://drive.google.com/uc?id=1VLoB0fxEWdCr1hrxl_DCrzXV1jkRHIJj)
+
 ## Instructions
 ### Scene
 | Toolbar  | Description |
@@ -45,16 +55,6 @@ A zone object is anything that exists in a zone. This can be a character, advers
 
 #### Editing/Removing objects
 When adding Characters and Adversaries, you choose from things that have already been created on FateCharacterSheet.com and they are imported to the table. Modifying items on the table (or removing them from the table) does not affect the original object. Removing any object from the table will cause you to lose any modifications that you've made to the object since adding it to the table. *Delete with caution!*.
-
-### Playing Online
-The owner of a scene can begin an online game by clicking the "Start Game" button. The chat log will prompt you when the game is launched and let you know that it is "waiting for players...". Once the server has initialized, click the "Join Game" button and you will be logged in. The browser will prompt you to allow our website to use your Camera and Microphone.
-
-Once you've connected, share the URL to this scene with your players. A player can navigate to the scene in their browser and then click the "Join Game" button.
-
-#### Settings
-The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
-
-![Scene Settings](https://drive.google.com/uc?id=1VLoB0fxEWdCr1hrxl_DCrzXV1jkRHIJj)
 
 #### Connection Troubleshooting
 * Our connections use WebRTC via your browser to make Peer to Peer connections. If your browser does not support WebRTC then you will not be able to use the online gaming functionality.
