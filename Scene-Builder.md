@@ -19,7 +19,7 @@ The owner of a scene can begin an online game by clicking the "Start Game" butto
 Once you've connected, share the URL to this scene with your players. A player can navigate to the scene in their browser and then click the "Join Game" button.
 
 1. Scene Owner - Launch the game by clicking the "Start Game Button"
-2. All players, including the Scene Owner, click the "Join Game" button
+2. All players - Click the "Join Game" button (including the Scene Owner)
 
 ### Settings
 The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
