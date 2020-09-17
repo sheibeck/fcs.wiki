@@ -13,12 +13,15 @@ Scene builder supports the following features:
 * Communicate with other players via chat, audio, and video.
   * Audio/Video communications require a computer with a camera and microphone.
 
-### Playing Online
-The owner of a scene can begin an online game by clicking the "Start Game" button. The chat log will prompt you when the game is launched and let you know that it is "waiting for players...". Once the server has initialized, click the "Join Game" button and you will be logged in. The browser will prompt you to allow our website to use your Camera and Microphone.
+## Playing Online
+The owner of a scene can begin an online game by clicking the "Start Game" button. The chat log will prompt you when the game is launched and let you know that it is "waiting for players...". Once the server has initialized, the scene owner and players should click the "Join Game" button and you will be logged in. The browser will prompt you to allow our website to use your Camera and Microphone.
 
 Once you've connected, share the URL to this scene with your players. A player can navigate to the scene in their browser and then click the "Join Game" button.
 
-#### Settings
+1. Scene Owner - Launch the game by clicking the "Start Game Button"
+2. All players, including the Scene Owner, click the "Join Game" button
+
+### Settings
 The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
 
 ![Scene Settings](https://drive.google.com/uc?id=1VLoB0fxEWdCr1hrxl_DCrzXV1jkRHIJj)
