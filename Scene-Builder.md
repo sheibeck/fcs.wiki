@@ -51,8 +51,8 @@ A zone object is anything that exists in a zone. This can be a character, advers
 
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Object Toolbar](https://user-images.githubusercontent.com/7874656/93626995-47a96480-f9b2-11ea-97fd-b163656b8bff.png) | 1. **Play Character**: Open the sheet and allow playing this character/adversary with Scene Builder <br> 2. **Refresh Data**: Update this object with the latest information from its connected sheet |
-![Zone Object Toolbar](https://drive.google.com/uc?id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this object has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Change Color**: Choose a color for this object <br> 5. **Make a Copy**: Make a new copy of this thing (not available for Characters) <br> 6. **Edit Portrait**: Set a portrait for this thing via a Url <br> 7. **Delete Object**: Delete this object |
+![Zone Object Toolbar](https://user-images.githubusercontent.com/7874656/93627588-27c67080-f9b3-11ea-86a6-ded3c2daca17.png) | 1. **Play Character**: Open the sheet and allow playing this character/adversary with Scene Builder <br> 2. **Refresh Data**: Update this object with the latest information from its connected sheet |
+![Zone Object Toolbar](https://user-images.githubusercontent.com/7874656/93626995-47a96480-f9b2-11ea-97fd-b163656b8bff.png) | 1. **Initiative Tracker**: Track whether this object has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Change Color**: Choose a color for this object <br> 5. **Make a Copy**: Make a new copy of this thing (not available for Characters) <br> 6. **Edit Portrait**: Set a portrait for this thing via a Url <br> 7. **Delete Object**: Delete this object |
 
 
 
