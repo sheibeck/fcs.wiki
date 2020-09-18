@@ -70,8 +70,10 @@ When adding Characters and Adversaries, you choose from things that have already
 ## FAQ
 * **Q**. When I'm playing a character from the VTT, I can't save it. 
   * **A**. Make sure that you are the owner of the character. You cannot edit characters that you did not create on your own account.
-* **Q**. The buttons don't show up for rolling my skills to the VTT
-  * **A**. Make sure you launch the character sheet from the VTT itself by clicking on the Play Character button located in the lower section of the left bar on your character.
+* **Q**. The buttons don't show up for rolling my skills to the Scene Builder chat.
+  * **A**. Make sure you launch the character sheet from the Scene Builder scene itself by clicking on the Play Character button located in the lower section of the left gray bar on your character.
+* **Q**. I'm clicking the blue buttons on my character sheet, but they are not sending it to the Scene Builder chat.
+  * **A**. Make sure that the game is running. Try closing your character sheet and re-opening it using the Play Character link from the Scene.
 * **Q**. Do my players need a subscription to use the VTT?
   * **A**. No, your players do not need a subscription to play in your scenes. You do need a subscription to create and run a scene.
 
