@@ -24,13 +24,13 @@ Once you've connected, share the URL to this scene with your players. A player c
 ### Settings
 The settings panel will allow you to update your user name. You can also enable/disable using audio and video as well as choose the devices for audio and video. After making changes in your settings you will need to exit the game and join it again for these changes to take effect.
 
-![Scene Settings](https://drive.google.com/uc?id=1VLoB0fxEWdCr1hrxl_DCrzXV1jkRHIJj)
+![Scene Settings](https://user-images.githubusercontent.com/7874656/93627319-c69e9d00-f9b2-11ea-92ac-a8707d05999f.png)
 
 ## Instructions
 ### Scene
 | Toolbar  | Description |
 | ------------- | ------------- |
-| ![Scene Toolbar](https://drive.google.com/uc?id=1eYsg2xI_YWTwnt-_VmJm-5B6PW5u4g-8) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Scene Aspect**: Add a new aspect to the Scene <br> 3. **Add Zone**: Add a new zone to the scene <br> 4. **Export Chat to Campaign** Export the chat log to a campaign <br> 5. **Settings**: View the Scene settings <br> 6. **Share Scene Url**: Copy the scene url to the clipboard <br> 7. **Help**: View help document <br> 8. **Show/Hide Chat**: Show or hide the chat log <br> 9. **Clear Chat Log**: Clear the chat log <br> 10. **Clear Scene**: Clear the entire scene |
+| ![Scene Toolbar](https://user-images.githubusercontent.com/7874656/93627293-bb4b7180-f9b2-11ea-8102-f645618f02fe.png) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Scene Aspect**: Add a new aspect to the Scene <br> 3. **Add Zone**: Add a new zone to the scene <br> 4. **Export Chat to Campaign** Export the chat log to a campaign <br> 5. **Settings**: View the Scene settings <br> 6. **Share Scene Url**: Copy the scene url to the clipboard <br> 7. **Help**: View help document <br> 8. **Show/Hide Chat**: Show or hide the chat log <br> 9. **Clear Chat Log**: Clear the chat log <br> 10. **Clear Scene**: Clear the entire scene |
 
 #### Pan & Zoom
 Using your mouse you can grab any part of the scene grid and drag it around to pan around the scene. Any object on the grid will stop you from panning, so you need to hover over a visible portion of the grid. You can also zoom in and out of the scene by using your mouse wheel.
@@ -38,7 +38,7 @@ Using your mouse you can grab any part of the scene grid and drag it around to p
 ### Zone
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Toolbar](https://drive.google.com/uc?id=1K6NSawoYvhvxuIX9ugqjFdPcg1m8K5hY)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url <br> 6. **Move Zone Forward**: Move this zone in front of another zone <br> 7. **Move Zone Backward**: Move this zone behind another zone <br> 8. **Delete Zone**: Remove this zone and all objects in it |
+![Zone Toolbar](https://user-images.githubusercontent.com/7874656/93627051-58f27100-f9b2-11ea-890a-7d3639333fff.png)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url <br> 6. **Move Zone Forward**: Move this zone in front of another zone <br> 7. **Move Zone Backward**: Move this zone behind another zone <br> 8. **Delete Zone**: Remove this zone and all objects in it |
 
 #### Adding & Deleting
 Adding a zone creates an empty zone in the scene. Removing a zone will delete any objects that are in that zone.
@@ -51,7 +51,7 @@ A zone object is anything that exists in a zone. This can be a character, advers
 
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Object Toolbar](https://drive.google.com/uc?id=1T0PyK0yWI4AIzW60HkJZsS6UQvhjgPci) | 1. **Play Character**: Open the sheet and allow playing this character/adversary with Scene Builder <br> 2. **Refresh Data**: Update this object with the latest information from its connected sheet |
+![Zone Object Toolbar](https://user-images.githubusercontent.com/7874656/93626995-47a96480-f9b2-11ea-97fd-b163656b8bff.png) | 1. **Play Character**: Open the sheet and allow playing this character/adversary with Scene Builder <br> 2. **Refresh Data**: Update this object with the latest information from its connected sheet |
 ![Zone Object Toolbar](https://drive.google.com/uc?id=1Hg_bqyHBRj5C3d6oQOnH_pn1oVLFop8Y) | 1. **Initiative Tracker**: Track whether this object has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Change Color**: Choose a color for this object <br> 5. **Make a Copy**: Make a new copy of this thing (not available for Characters) <br> 6. **Edit Portrait**: Set a portrait for this thing via a Url <br> 7. **Delete Object**: Delete this object |
 
 
