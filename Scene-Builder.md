@@ -38,7 +38,7 @@ Using your mouse you can grab any part of the scene grid and drag it around to p
 ### Zone
 | Toolbar  | Description |
 | ------------- | ------------- |
-![Zone Toolbar](https://user-images.githubusercontent.com/7874656/93627051-58f27100-f9b2-11ea-890a-7d3639333fff.png)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Add an existing Character <br> 3. **Add Adversary**: Add an existing Adversary <br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url <br> 6. **Move Zone Forward**: Move this zone in front of another zone <br> 7. **Move Zone Backward**: Move this zone behind another zone <br> 8. **Delete Zone**: Remove this zone and all objects in it |
+![Zone Toolbar](https://user-images.githubusercontent.com/7874656/93627051-58f27100-f9b2-11ea-890a-7d3639333fff.png)| 1. **Add Zone Aspect**: Add an aspect to the zone <br> 2. **Add Character**: Search your and your players characters and add them to the scene <br> 3. **Add Adversary**: Search and add adversaries<br> 4. **Add NPC**: Create an ad-hoc character <br> 5. **Edit Zone Image**: Add an image to the zone via a Url <br> 6. **Move Zone Forward**: Move this zone in front of another zone <br> 7. **Move Zone Backward**: Move this zone behind another zone <br> 8. **Delete Zone**: Remove this zone and all objects in it |
 
 #### Adding & Deleting
 Adding a zone creates an empty zone in the scene. Removing a zone will delete any objects that are in that zone.
@@ -76,6 +76,10 @@ When adding Characters and Adversaries, you choose from things that have already
   * **A**. Make sure that the game is running. Try closing your character sheet and re-opening it using the Play Character link from the Scene.
 * **Q**. Do my players need a subscription to use the VTT?
   * **A**. No, your players do not need a subscription to play in your scenes. You do need a subscription to create and run a scene.
+* **Q**. I'm trying to add a character that one of my players created, but they aren't showing up when I search
+  * **A**. If the player just added their character it could take a minute or two for them to show up in the search.
+* **Q**. I created an adversary and I want to add it to my scene but it isn't showing up in the search.
+  * **A**. If you recently created it, wait for a minute or two and it should show up. Additionally, if you marked the *private* checkbox when you saved your adversary then you will want to check the "Search Only My Adversaries" checkbox when you search from Scene Builder. When this box is not checked, it will only search public adversaries.
 
 
 
