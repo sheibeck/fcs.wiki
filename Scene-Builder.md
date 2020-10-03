@@ -30,7 +30,7 @@ The settings panel will allow you to update your user name. You can also enable/
 ### Scene
 | Toolbar  | Description |
 | ------------- | ------------- |
-| ![Scene Toolbar](https://user-images.githubusercontent.com/7874656/93627293-bb4b7180-f9b2-11ea-8102-f645618f02fe.png) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Scene Aspect**: Add a new aspect to the Scene <br> 3. **Add Zone**: Add a new zone to the scene <br> 4. **Export Chat to Campaign** Export the chat log to a campaign <br> 5. **Settings**: View the Scene settings <br> 6. **Share Scene Url**: Copy the scene url to the clipboard <br> 7. **Help**: View help document <br> 8. **Show/Hide Chat**: Show or hide the chat log <br> 9. **Clear Chat Log**: Clear the chat log <br> 10. **Clear Scene**: Clear the entire scene |
+| ![Scene Toolbar](https://user-images.githubusercontent.com/7874656/7874656/95000766-9ef22c00-0591-11eb-842e-872e9627282e.png) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Scene Aspect**: Add a new aspect to the Scene <br> 3. **Add Zone**: Add a new zone to the scene <br> 4. **Export Chat to Campaign** Export the chat log to a campaign <br> 5. **Settings**: View the Scene settings <br> 6. **Share Scene Url**: Copy the scene url to the clipboard <br> 7. **Help**: View help document <br> 8. **Show/Hide Chat**: Show or hide the chat log <br> 9. **Clear Chat Log**: Clear the chat log <br> 10. **Clear Scene**: Clear the entire scene |
 
 #### Pan & Zoom
 Using your mouse you can grab any part of the scene grid and drag it around to pan around the scene. Any object on the grid will stop you from panning, so you need to hover over a visible portion of the grid. You can also zoom in and out of the scene by using your mouse wheel.
