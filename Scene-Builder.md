@@ -80,7 +80,7 @@ When adding Characters and Adversaries, you choose from things that have already
   * **A**. If the player just added their character it could take a minute or two for them to show up in the search.
 * **Q**. I created an adversary and I want to add it to my scene but it isn't showing up in the search.
   * **A**. If you recently created it, wait for a minute or two and it should show up. Additionally, if you marked the *private* checkbox when you saved your adversary then you will want to check the "Search Only My Adversaries" checkbox when you search from Scene Builder. When this box is not checked, it will only search public adversaries.
-* **Q**. How do I set my character portrait so that it will show up when I add them to a Scene.
+* **Q**. How do I set my character portrait so that it will show up when I add them to a Scene?
   * **A**. Go to your character sheet and scroll to the bottom. You will see a character portrait input box. Make sure that you paste a URl to an image by right-clicking an image in your browser and copying the **image address**.
 
 
