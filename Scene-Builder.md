@@ -33,7 +33,9 @@ The settings panel will allow you to update your user name. You can also enable/
 | ![Scene Toolbar](https://user-images.githubusercontent.com/7874656/95000766-9ef22c00-0591-11eb-842e-872e9627282e.png) | 1. **New Turn**: Reset all initiative trackers <br> 2. **Add Scene Aspect**: Add a new aspect to the Scene <br> 3. **Add Zone**: Add a new zone to the scene <br> 4. **Fate SRD**: Open a window with Fate SRD for rules <br> 5. **Export Chat to Campaign** Export the chat log to a campaign <br> 6. **Settings**: View the Scene settings <br> 7. **Copy Scene Url**: Copy the scene url to the clipboard <br> 8. **Help**: View help document <br> 9. **Show/Hide Chat**: Show or hide the chat log <br> 10. **Clear Chat Log**: Clear the chat log <br> 11. **Clear Scene**: Clear the entire scene |
 
 #### Pan & Zoom
-Using your mouse you can grab any part of the scene grid and drag it around to pan around the scene. Any object on the grid will stop you from panning, so you need to hover over a visible portion of the grid. You can also zoom in and out of the scene by using your mouse wheel.
+* Zoom in and out: Alt + MouseWheel
+* Drag game board: Right-Clicking anywhere and drag your mouse
+* Scroll game board: MouseWheel for up/down, Shift+MouseWhee for left/right
 
 ### Zone
 | Toolbar  | Description |
@@ -54,18 +56,18 @@ A zone object is anything that exists in a zone. This can be a character, advers
 ![Zone Object Toolbar](https://user-images.githubusercontent.com/7874656/95000846-5dae4c00-0592-11eb-883c-3eae562146f2.png) | 1. **Drag Object**: Click on this drag the object in the zone <br> 2. **Hide All**: Hide all sections of the object (Aspects, Skills, Stress, etc.) <br> 3. **Show All**: Show all sections of the object (Aspects, Skills, Stress, etc.) <br> 4. **Play Character**: Open the sheet and allow playing this character/adversary with Scene Builder <br> 5. **Refresh Data**: Update this object with the latest information from its connected sheet |
 ![Zone Object Toolbar](https://user-images.githubusercontent.com/7874656/93626995-47a96480-f9b2-11ea-97fd-b163656b8bff.png) | 1. **Initiative Tracker**: Track whether this object has taken an action yet <br> 2. **Create Advantage/Boost**: Create a temporary aspect or boost on this thing <br> 3. **Move To Zone**: Move this thing to another zone <br> 4. **Change Color**: Choose a color for this object <br> 5. **Make a Copy**: Make a new copy of this thing (not available for Characters) <br> 6. **Edit Portrait**: Set a portrait for this thing via a Url <br> 7. **Delete Object**: Delete this object |
 
-
-
 #### Editing/Removing objects
 When adding Characters and Adversaries, you choose from things that have already been created on FateCharacterSheet.com and they are imported to the table. Modifying items on the table (or removing them from the table) does not affect the original object. Removing any object from the table will cause you to lose any modifications that you've made to the object since adding it to the table. *Delete with caution!*.
 
-#### Connection Troubleshooting
+#### Moving objects
+If an object is behind another thing, click anywhere on that object to bring it to the front.
+
+## Connection Troubleshooting
 * Our connections use WebRTC via your browser to make Peer to Peer connections. If your browser does not support WebRTC then you will not be able to use the online gaming functionality.
 * If a player has trouble connecting, make sure the game server is still running, then the player should refresh their browser and try using the "Join Game" button again.
 * If the game server disconnects, everyone should refresh their browser and join the game again starting with the game host (the person who owns the scene). Once the host has started the game server and logged in, then everyone should refresh and join the game. 
   * Each time the game launches it gains a new random Id and the players need to refresh to get the new id from the scene, so it's important that they refresh AFTER the game server has started up.
 * If the host disconnects, but the game server still appears to be running, try just hitting the "Join Game" button again. If that doesn't work, you'll need to perform the steps above with restarting the game server and having everyone join the game again.
-
 
 ## FAQ
 * **Q**. When I'm playing a character from the VTT, I can't save it. 
