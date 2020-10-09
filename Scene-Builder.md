@@ -35,7 +35,7 @@ The settings panel will allow you to update your user name. You can also enable/
 #### Pan & Zoom
 * Zoom in and out: Alt + MouseWheel
 * Drag game board: Right-Clicking anywhere and drag your mouse
-* Scroll game board: MouseWheel for up/down, Shift+MouseWhee for left/right
+* Scroll game board: MouseWheel for up/down, Shift + MouseWheel for left/right
 
 ### Zone
 | Toolbar  | Description |
