@@ -76,6 +76,7 @@ If an object is behind another thing, click anywhere on that object to bring it 
   * **A**. Make sure you launch the character sheet from the Scene Builder scene itself by clicking on the Play Character button located in the lower section of the left gray bar on your character.
 * **Q**. I'm clicking the blue buttons on my character sheet, but they are not sending it to the Scene Builder chat.
   * **A**. Make sure that the game is running. Try closing your character sheet and re-opening it using the Play Character link from the Scene.
+  * **A**. For fields like consequences, skills, and approaches make sure there is a value set in the field your.
 * **Q**. Do my players need a subscription to use the VTT?
   * **A**. No, your players do not need a subscription to play in your scenes. You do need a subscription to create and run a scene.
 * **Q**. I'm trying to add a character that one of my players created, but they aren't showing up when I search
