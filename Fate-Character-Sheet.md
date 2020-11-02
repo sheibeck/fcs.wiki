@@ -22,7 +22,9 @@ Navigate to your [Account Page](https://fatecharactersheet.com/account) and clic
 You can create and manage your campaigns. See the [Campaigns Page](https://github.com/sheibeck/fcs/wiki/Campaigns) for more information about this feature.
 
 ## Tagging
-You can create custom tags for your characters and adversaries. These can help when trying to search for items. For example, you could tag all the characters that you are using in a specific campaign with the campaign name, or you could tag adversaries with the language they are written in.
+You can create custom tags for your characters and adversaries. These can help when trying to search for items. For example, you could tag all the characters that you are using in a specific campaign with the campaign name, or you could tag adversaries with the language they are written in. To add a new tag simply type the tag you want then hit the TAB key. To remove a tag click on the x located to the right of the tag.
+
+For characters, the tag field is located in the character properties section at the bottom of the character sheet. You may need to expand this section to see the field.
 
 ## FAQ
 **Q**: **I can't save a character. I only have the option to print.**
