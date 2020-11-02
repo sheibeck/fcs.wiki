@@ -19,7 +19,7 @@ Subscribing gives you access to the following enhanced features.
 Navigate to your [Account Page](https://fatecharactersheet.com/account) and click the **Manage** link next to Subscription and you will be navigated to the Stripe customer service portal. From here you can manage your subscription, including canceling it.
 
 ## Campaigns
-See the [Campaigns Page](https://github.com/sheibeck/fcs/wiki/Campaigns).
+You can create and manage your campaigns. See the [Campaigns Page](https://github.com/sheibeck/fcs/wiki/Campaigns) for more information about this feature.
 
 ## FAQ
 **Q**: **I can't save a character. I only have the option to print.**
