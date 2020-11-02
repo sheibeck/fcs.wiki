@@ -19,7 +19,7 @@ Subscribing gives you access to the following enhanced features.
 Navigate to your [Account Page](https://fatecharactersheet.com/account) and click the **Manage** link next to Subscription.
 
 ## Campaigns
-See the [Campaigns Page].
+See the [Campaigns Page](https://github.com/sheibeck/fcs/wiki/Campaigns).
 
 ### Public Sessions
 Marking a session as public will make the session show up on the Public Campaign Summary page. Any extra details (see below) will not show up in the campaign summary which will allow you to add these details but keep them for the GM's eyes only.
