@@ -1,12 +1,10 @@
 We use a variety of tools to run our website. Our technology stack includes the following services:
 
-* Website 
-  * VueJS, Bootstrap, Font Awesome
-  * This is the primary language we use for our website
-* Amazon Web Services
+* Front-end
+  * VueJS 2, Bootstrap 4, Font Awesome
+* Back-end: Amazon Web Services
   * S3, DynamoDb, Cognito, Route53, Cloudfront
-* Heroku
-  * An endpoint for our PeerServer
+  * Heroku: an endpoint for our Peer Server
 * Stripe
   * For managing user subscriptions
 * Analytics
