@@ -1,4 +1,4 @@
-See the [Campaign] page Campaigns allow you to create session logs to track and detail your campaign world and adventures.
+Campaigns allow you to create session logs to track and detail your campaign world and adventures.
 
 ## Public Sessions
 Marking a session as public will make the session show up on the Public Campaign Summary page. Any extra details (see below) will not show up in the campaign summary which will allow you to add these details but keep them for the GM's eyes only.
