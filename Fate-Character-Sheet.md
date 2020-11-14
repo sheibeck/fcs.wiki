@@ -18,6 +18,19 @@ Subscribing gives you access to the following enhanced features.
 #### How do I cancel my subscription?
 Navigate to your [Account Page](https://fatecharactersheet.com/account) and click the **Manage** link next to Subscription and you will be navigated to the Stripe customer service portal. From here you can manage your subscription, including canceling it.
 
+## Character Sheets
+### [Fate Anything](https://fatecharactersheet.com/charactersheet/fate-anything)
+* You can Lock/Un-lock editing of your sheet by clicking the padlock in the header.
+* Templates
+  * You can save your sheet edits as a Template that other players can apply to their Fate Anything characters.
+    * Template editing/saving/deleting is located in the Character Properties section at the bottom of the character sheet
+    * You can only interact with templates from a character that has been created with the Fate Anything sheet
+  * To use a template created by another player
+    1. create and save a new character using the Fate Anything sheet. 
+    2. Scroll down to the Character Properties and search for an existing template and select it.
+    3. Click the Apply button to update your character. 
+    4. Save your character to make the selection permanent.
+
 ## Campaigns
 You can create and manage your campaigns. See the [Campaigns Page](https://github.com/sheibeck/fcs/wiki/Campaigns) for more information about this feature.
 
