@@ -1,4 +1,4 @@
-> # Amazon AWS is currently experiencing issues. This is affecting the ability to login to our website. We apologize for any inconvenience. At this time, we do not have an ETA on a fix.
+> # Amazon AWS is currently experiencing issues. This is affecting the ability to login to our website. [More Information].(https://github.com/sheibeck/fcs/issues/97)
 
 ![Fate Character Sheet Logo](https://fatecharactersheet.com/static/img/big-logo.png)
 
