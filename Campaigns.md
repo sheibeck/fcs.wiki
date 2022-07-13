@@ -7,12 +7,14 @@ Marking a session as public will make the session show up on the Public Campaign
 The sessions can use markdown to format the text you type. This website uses ShodownJs for rendering markdown. The full list of supported markdown can be found at [ShowdownJs Github Page](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax).
 
 ### FateCharacterSheet Custom Tags
-Additionally, there are custom tags specific to Fate Character Sheet. These tags will automatically populate the Important Things section when you use them. This allows you to see important things about your campaign at a glance. Currently, supported tags are (include the quotes when adding tags):
+Additionally, there are custom tags specific to Fate Character Sheet. These tags will automatically populate the Important Things section when you use them. This allows you to see important things about your campaign at a glance. Currently, supported tags are:
 
-* **#**"_Character Name_"
-* **~**"_Campaign Aspect_"
-* **!**"_Issue Description_"
-* **@**"_Face or Place Name_"
+* **#**_CharacterName_ or **#**"_Character Name_"
+* **~**_CampaignAspect_ or  **~**"_Campaign Aspect_"
+* **!**_Issue_ or **!**"_Issue Description_"
+* **@**_FacePlace_ or **@**"_Face or Place Name_"
+
+You must use double quotes for tags that have spaces in them. But for single-word tags, you do not need to use quotes.
 
 You can associate extra details to any tag by enclosing the text in square brackets and making sure it comes right after the tagged item (be sure to include the space between the tag and the brackets). For example:
 
